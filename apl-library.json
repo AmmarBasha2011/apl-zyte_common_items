@@ -1,0 +1,20 @@
+{
+  "name": "zyte_common_items",
+  "package": "zyte-common-items",
+  "version": "1.0.0",
+  "title": "مكتبة zyte_common_items — مكتبة zyte_common_items للغة APL للغة APL",
+  "description": "مكتبة zyte_common_items للغة APL. كلمات عربية للغة APL تلف حزمة zyte_common_items.",
+  "entry": "zyte_common_items_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zyte-common-items"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zyte_common_items"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zyte_common_items"
+}
